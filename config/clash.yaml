@@ -1103,8 +1103,8 @@ rules:
   - "DOMAIN,vod-fa-aoc.tv.apple.com,默认节点"
   - "DOMAIN,vod-ap1-aoc.tv.apple.com,默认节点"
   - "DOMAIN-SUFFIX,linux.sb,默认节点"
-  - "IP-CIDR,154.219.105.186/32,DIRECT"
-  - "IP-CIDR,45.130.166.121/32,DIRECT"
+  - "IP-CIDR,154.219.105.186/32,DIRECT,no-resolve"
+  - "IP-CIDR,45.130.166.121/32,DIRECT,no-resolve"
   - "DOMAIN,linear-fa-p-har-prod-b.tv.apple.com,推流地址"
   - "DOMAIN,hls-amt.itunes.apple.com,推流地址"
   - "DOMAIN,amp-api.podcasts.apple.com,Apple"
@@ -1120,6 +1120,15 @@ rules:
   - "DOMAIN-SUFFIX,blobstore.apple.com,Apple Music"
   - "DOMAIN-SUFFIX,music.apple.com,Apple Music"
   - "PROCESS-NAME,Music,Apple Music"
+
+  # 常用服务域名
+  - "DOMAIN,chatgpt.com,OpenAI"
+  - "DOMAIN,api.openai.com,OpenAI"
+  - "DOMAIN,gemini.google.com,Google"
+  - "DOMAIN,www.youtube.com,YouTube"
+  - "DOMAIN,youtube.com,YouTube"
+  - "DOMAIN,api.anthropic.com,Claude"
+  - "DOMAIN,x.com,Twitter"
 
   # 游戏下载 CDN - 54 条（来自原 steamdl 规则源）
   - "DOMAIN,assets1.xboxlive.cn,Steam下载"
