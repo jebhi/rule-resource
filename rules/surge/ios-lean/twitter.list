@@ -1,0 +1,13 @@
+# iOS lean variant; omitted domains follow subsequent rules or FINAL.
+DOMAIN-SUFFIX,cms-twdigitalassets.com
+DOMAIN-SUFFIX,t.co
+DOMAIN-SUFFIX,tweetdeck.com
+DOMAIN-SUFFIX,twimg.co
+DOMAIN-SUFFIX,twimg.com
+DOMAIN-SUFFIX,twimg.org
+DOMAIN-SUFFIX,twtrdns.net
+DOMAIN-SUFFIX,twttr.com
+DOMAIN-SUFFIX,twttr.net
+DOMAIN-SUFFIX,twvid.com
+DOMAIN-SUFFIX,x.com
+DOMAIN-KEYWORD,twitter
