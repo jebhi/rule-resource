@@ -1,0 +1,22 @@
+# iOS lean variant; omitted domains follow subsequent rules or FINAL.
+DOMAIN,yt3.googleusercontent.com
+DOMAIN-SUFFIX,youtube
+DOMAIN-SUFFIX,ytimg.com
+DOMAIN-SUFFIX,withyoutube.com
+DOMAIN-SUFFIX,youtu.be
+DOMAIN-SUFFIX,youtube-nocookie.com
+DOMAIN-SUFFIX,yt.be
+DOMAIN-SUFFIX,youtube.cat
+DOMAIN-SUFFIX,youtubemobilesupport.com
+DOMAIN-SUFFIX,youtubekids.com
+DOMAIN-SUFFIX,youtube.tv
+DOMAIN-SUFFIX,youtube.soy
+DOMAIN-SUFFIX,ggpht.com
+DOMAIN-SUFFIX,youtube.com
+DOMAIN-SUFFIX,googlevideo.com
+DOMAIN-SUFFIX,youtube.googleapis.com
+DOMAIN-SUFFIX,youtubeembeddedplayer.googleapis.com
+DOMAIN-SUFFIX,youtubei.googleapis.com
+DOMAIN-SUFFIX,youtube-ui.l.google.com
+DOMAIN-SUFFIX,wide-youtube.l.google.com
+DOMAIN-SUFFIX,ggpht.cn
